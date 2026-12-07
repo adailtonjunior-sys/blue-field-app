@@ -2,6 +2,19 @@
 
 Aplicativo de auditoria de execução **RED** inspirado no modelo da Coca-Cola e adaptado ao portfólio **Ambev** de Araraquara/SP. Reúne checklist de gôndola, validade **FEFO**, **Share of Cold**, preços da concorrência, plano de ação (guided selling) e relatório executivo — em um PWA instalável e offline.
 
+## Aplicativo online
+
+- **App (HTTPS, instalável no celular):** https://adailtonjunior-sys.github.io/blue-field-app/
+- **Código-fonte:** https://github.com/adailtonjunior-sys/blue-field-app
+
+### Instalar no celular
+
+- **Android (Chrome):** abra o link acima → menu ⋮ → *Instalar aplicativo* (ou *Adicionar à tela inicial*).
+- **iPhone (Safari):** abra o link → botão Compartilhar → *Adicionar à Tela de Início*.
+
+Após a primeira carga o app funciona offline e os dados ficam salvos no aparelho.
+
+
 ## Conteúdo
 
 - **71 SKUs Ambev** extraídos de `tabela_skus_ambev_araraquara.xlsx` (59 marcados como foco RED).
