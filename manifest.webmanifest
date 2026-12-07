@@ -1,0 +1,36 @@
+{
+  "name": "BLUE Field App — Execução RED",
+  "short_name": "BLUE Field",
+  "description": "Auditoria RED, mix, share of cold, validade FEFO e inteligência de portfólio Ambev nos PDVs de Araraquara.",
+  "id": "blue-field-app",
+  "start_url": "./#/home",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f2f5fa",
+  "theme_color": "#04122b",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Auditar loja",
+      "short_name": "Auditar",
+      "url": "./#/auditoria",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Catálogo de SKUs",
+      "short_name": "Catálogo",
+      "url": "./#/catalogo",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

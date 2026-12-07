@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BLUE Field App — Execução RED</title>
+  <meta name="description" content="BLUE Field App: auditoria de execução RED, mix, share of cold, validade FEFO e inteligência de portfólio Ambev nos PDVs de Araraquara.">
+  <meta name="theme-color" content="#04122b">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BLUE Field">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/home" aria-label="BLUE Field — início">
+        <img class="brand-logo" src="icons/icon-192.png" alt="" width="42" height="42">
+        <span class="brand-txt"><b>BLUE<span>FIELD</span></b><small>Consultoria Blue</small></span>
+      </a>
+
+      <nav class="side-nav" aria-label="Navegação principal">
+        <a href="#/home" data-route="home" data-nav="home"><span class="ni"></span>Início</a>
+        <a href="#/lojas" data-route="lojas" data-nav="lojas"><span class="ni"></span>Pontos de venda</a>
+        <a href="#/auditoria" data-route="auditoria" data-nav="auditoria"><span class="ni"></span>Auditoria RED</a>
+        <a href="#/catalogo" data-route="catalogo" data-nav="catalogo"><span class="ni"></span>Catálogo de SKUs</a>
+        <a href="#/relatorio" data-route="relatorio" data-nav="relatorio"><span class="ni"></span>Relatório</a>
+      </nav>
+
+      <div class="side-card">
+        <span class="eyebrow light">METODOLOGIA</span>
+        <b>BLUE Execution Audit</b>
+        <p>Base RED Coca-Cola · IEP · FEFO · 71 SKUs Ambev</p>
+        <a href="#/sobre">Ver metodologia</a>
+      </div>
+      <div class="side-foot">v1.0 · Araraquara / SP</div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <a class="topbar-brand" href="#/home">
+          <img src="icons/icon-192.png" alt="" width="30" height="30">
+          <span><b>BLUE</b> Field</span>
+        </a>
+        <button class="store-chip" id="storeChip" data-act="store-picker" aria-label="Trocar ponto de venda"></button>
+        <button class="icon-btn" data-act="settings" aria-label="Ajustes do aplicativo">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9"/><path d="M17 7h3"/><circle cx="15" cy="7" r="2"/><path d="M4 17h3"/><path d="M11 17h9"/><circle cx="9" cy="17" r="2"/></svg>
+        </button>
+      </header>
+
+      <main id="app" class="app" tabindex="-1"></main>
+    </div>
+
+    <nav class="tabbar" aria-label="Navegação rápida">
+      <a href="#/home" class="tab" data-nav="home"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg><span>Início</span></a>
+      <a href="#/lojas" class="tab" data-nav="lojas"><svg viewBox="0 0 24 24"><path d="M4 9h16l-1.4-5.5H5.4L4 9Z"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg><span>Lojas</span></a>
+      <a href="#/auditoria" class="tab tab-fab" data-nav="auditoria"><span class="fab"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2"/><path d="m8.5 12.5 2.2 2.2 4.8-4.8"/></svg></span><span>Auditar</span></a>
+      <a href="#/catalogo" class="tab" data-nav="catalogo"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Catálogo</span></a>
+      <a href="#/relatorio" class="tab" data-nav="relatorio"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20v-6"/><path d="M11 20V8"/><path d="M16 20V4"/></svg><span>Relatório</span></a>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/core.js"></script>
+  <script src="assets/ui-home.js"></script>
+  <script src="assets/ui-audit.js"></script>
+  <script src="assets/ui-audit2.js"></script>
+  <script src="assets/ui-catalog.js"></script>
+  <script src="assets/sheets.js"></script>
+  <script src="assets/boot.js"></script>
+</body>
+</html>

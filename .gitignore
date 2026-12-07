@@ -1,0 +1,14 @@
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Ferramentas
+__pycache__/
+*.pyc
+*.log
+cloudflared.exe
+
+# Editores
+.vscode/
+.idea/
